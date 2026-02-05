@@ -1,0 +1,2 @@
+# Simples-Analise-Ticker
+
